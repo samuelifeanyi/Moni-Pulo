@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Insights | Moni Pulo (Petroleum Development) Ltd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">MP</div>
+            <div class="logo-text">Moni <span>Pulo</span></div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="about.html" class="">About</a></li>
+            <li><a href="operations.html" class="">Operations</a></li>
+            <li><a href="assets.html" class="">Assets</a></li>
+            <li><a href="leadership.html" class="">Leadership</a></li>
+            <li><a href="hse.html" class="">HSE</a></li>
+            <li><a href="news.html" class="active">News</a></li>
+            <li><a href="contact.html" class="">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+    <div class="mobile-menu-overlay" onclick="toggleMenu()"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" onclick="toggleMenu()"><i class="fas fa-times"></i></button>
+        <ul class="nav-links">
+            <li><a href="about.html" onclick="toggleMenu()">About</a></li>
+            <li><a href="operations.html" onclick="toggleMenu()">Operations</a></li>
+            <li><a href="assets.html" onclick="toggleMenu()">Assets</a></li>
+            <li><a href="leadership.html" onclick="toggleMenu()">Leadership</a></li>
+            <li><a href="hse.html" onclick="toggleMenu()">HSE</a></li>
+            <li><a href="news.html" onclick="toggleMenu()">News</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div>
+            <span class="section-tag">News & Insights</span>
+            <h1>Latest Updates</h1>
+            <p>Stay informed about our operations and industry developments</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span style="color: var(--text-muted);">News & Insights</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section>
+        <div class="animate" style="max-width: 1200px; margin: 0 auto;">
+            <div style="background: var(--bg-light); border-radius: 24px; overflow: hidden; border: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr;">
+                <div style="background: linear-gradient(135deg, #1e293b 0%, #334155 100%); display: flex; align-items: center; justify-content: center; min-height: 400px;">
+                    <i class="fas fa-oil-well" style="font-size: 6rem; color: var(--text-muted); opacity: 0.2;"></i>
+                </div>
+                <div style="padding: 3rem; display: flex; flex-direction: column; justify-content: center;">
+                    <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+                        <span style="background: var(--accent); color: var(--text-dark); padding: 0.3rem 0.8rem; border-radius: 50px; font-size: 0.75rem; font-weight: 700;">FEATURED</span>
+                        <span style="color: var(--text-muted); font-size: 0.85rem;">January 15, 2024</span>
+                    </div>
+                    <h2 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1rem; line-height: 1.3;">Well Optimization Program Commences in Abana Field</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.7;">
+                        Moni Pulo has commenced plans to carry out well optimization in its Abana field, continuing our drive to maximize hydrocarbon production and recovery from existing assets. The program includes workover activities and production enhancement techniques across multiple wells.
+                    </p>
+                    <a href="#" class="btn-outline">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Grid -->
+    <section style="background: var(--bg-light);">
+        <div class="section-header animate">
+            <span class="section-tag">Recent News</span>
+            <h2 class="section-title">Company Updates</h2>
+            <p class="section-subtitle">The latest from Moni Pulo operations and activities</p>
+        </div>
+        <div class="card-grid">
+            <div class="news-card animate">
+                <div class="news-image"><i class="fas fa-globe"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Industry Insight | December 2023</div>
+                    <h3>Patriotism Drives Nigeria's Indigenous E&P Sector</h3>
+                    <p>Dr. Seinye O.B. Lulu-Briggs discusses how patriotism and belief in Nigeria's incredible resources drives investment in the emerging gas-to-power and in-field refining sectors.</p>
+                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-card animate animate-delay-1">
+                <div class="news-image"><i class="fas fa-award"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Milestone | November 2023</div>
+                    <h3>HSE Excellence Recognition</h3>
+                    <p>Our commitment to safety continues to earn industry recognition with consistent achievement of NLTI milestones across all offshore and onshore facilities.</p>
+                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-card animate animate-delay-2">
+                <div class="news-image"><i class="fas fa-chart-line"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Operations | October 2023</div>
+                    <h3>3D Seismic Data Processing Completed</h3>
+                    <p>Processing of 3D seismic data across OML 114 and OPL 231 has been completed, providing enhanced subsurface imaging for future drilling decisions.</p>
+                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-card animate">
+                <div class="news-image"><i class="fas fa-handshake"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Partnership | September 2023</div>
+                    <h3>Strategic Partnership for Field Development</h3>
+                    <p>Moni Pulo announces new strategic partnership to accelerate development of exploration assets and increase production volumes across concessions.</p>
+                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-card animate animate-delay-1">
+                <div class="news-image"><i class="fas fa-graduation-cap"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Community | August 2023</div>
+                    <h3>Community Development Initiative Launched</h3>
+                    <p>New education and healthcare programs launched for host communities in the Niger Delta as part of Moni Pulo's corporate social responsibility.</p>
+                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-card animate animate-delay-2">
+                <div class="news-image"><i class="fas fa-fire-alt"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Gas | July 2023</div>
+                    <h3>Gas Commercialization Strategy Unveiled</h3>
+                    <p>Moni Pulo outlines strategy to monetize over 1 Tscf of recoverable gas reserves, targeting Nigeria's emerging gas-to-power sector.</p>
+                    <a href="#" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industry Insights -->
+    <section>
+        <div class="section-header animate">
+            <span class="section-tag">Insights</span>
+            <h2 class="section-title">Industry Perspectives</h2>
+            <p class="section-subtitle">Thought leadership from Moni Pulo executives</p>
+        </div>
+        <div style="max-width: 1000px; margin: 0 auto;">
+            <div class="animate" style="background: var(--bg-light); border-radius: 20px; padding: 2.5rem; border: 1px solid var(--border); margin-bottom: 2rem;">
+                <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #1e293b 0%, #334155 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                        <i class="fas fa-user" style="color: var(--text-muted);"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">The Future of Indigenous Oil & Gas in Nigeria</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 1rem; line-height: 1.7;">
+                            "As indigenous operators, we have a unique opportunity to shape Nigeria's energy future. With over 1 Tscf of recoverable gas across our asset base, we are positioning Moni Pulo to be a key player in the gas-to-power revolution that Nigeria desperately needs."
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                            <div>
+                                <span style="font-weight: 600;">Dr. Seinye O.B. Lulu-Briggs</span>
+                                <span style="color: var(--text-muted); font-size: 0.9rem;"> — Executive Vice-Chairman</span>
+                            </div>
+                            <a href="#" class="news-link">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="animate animate-delay-1" style="background: var(--bg-light); border-radius: 20px; padding: 2.5rem; border: 1px solid var(--border);">
+                <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #1e293b 0%, #334155 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                        <i class="fas fa-user" style="color: var(--text-muted);"></i>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.3rem; margin-bottom: 0.5rem;">Safety Culture: Beyond Compliance</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 1rem; line-height: 1.7;">
+                            "Achieving 5 million NLTI hours is not just a number — it represents our collective commitment to ensuring every worker returns home safely. Safety is embedded in our culture, not just our procedures."
+                        </p>
+                        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                            <div>
+                                <span style="font-weight: 600;">HSE Management Team</span>
+                                <span style="color: var(--text-muted); font-size: 0.9rem;"> — Moni Pulo Limited</span>
+                            </div>
+                            <a href="#" class="news-link">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section style="background: var(--bg-light);">
+        <div style="max-width: 800px; margin: 0 auto; background: var(--bg); border-radius: 24px; padding: 3rem; text-align: center; border: 1px solid var(--border); position: relative; overflow: hidden;">
+            <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gradient-1);"></div>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1rem;">Stay Updated With Our Newsletter</h3>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Subscribe to receive the latest news, operational updates, and insights from Moni Pulo Limited.</p>
+            <form style="display: flex; gap: 1rem; max-width: 500px; margin: 0 auto;" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                <input type="email" placeholder="Enter your email address" required style="flex: 1; padding: 1rem 1.5rem; border-radius: 50px; border: 1px solid var(--border); background: var(--bg-light); color: var(--text); font-size: 1rem; outline: none;">
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">MP</div>
+                    <div class="logo-text">Moni <span>Pulo</span></div>
+                </a>
+                <p>Indigenous oil and natural gas exploration and production company operating in the Niger Delta region of Nigeria since 1992.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="leadership.html">Leadership</a></li>
+                    <li><a href="about.html#founder">Our Founder</a></li>
+                    <li><a href="hse.html">HSE</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Operations</h4>
+                <ul>
+                    <li><a href="operations.html">Exploration</a></li>
+                    <li><a href="operations.html">Production</a></li>
+                    <li><a href="assets.html">Assets</a></li>
+                    <li><a href="operations.html">Facilities</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="news.html">News & Insights</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html">Careers</a></li>
+                    <li><a href="news.html">Media</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Moni Pulo (Petroleum Development) Ltd. All rights reserved. | RC 183333</p>
+        </div>
+    </footer>
+    <script>
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('active');
+            document.querySelector('.mobile-menu-overlay').classList.toggle('active');
+        }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.animate').forEach(el => observer.observe(el));
+        function animateCounter(el) {
+            const target = parseInt(el.getAttribute('data-count'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) { el.textContent = target.toLocaleString(); clearInterval(timer); }
+                else el.textContent = Math.floor(current).toLocaleString();
+            }, 16);
+        }
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+                    entry.target.classList.add('counted');
+                    animateCounter(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        document.querySelectorAll('.stat-number[data-count]').forEach(el => counterObserver.observe(el));
+    </script>
+</body>
+</html>

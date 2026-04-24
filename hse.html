@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSE | Moni Pulo (Petroleum Development) Ltd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">MP</div>
+            <div class="logo-text">Moni <span>Pulo</span></div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="about.html" class="">About</a></li>
+            <li><a href="operations.html" class="">Operations</a></li>
+            <li><a href="assets.html" class="">Assets</a></li>
+            <li><a href="leadership.html" class="">Leadership</a></li>
+            <li><a href="hse.html" class="active">HSE</a></li>
+            <li><a href="news.html" class="">News</a></li>
+            <li><a href="contact.html" class="">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+    <div class="mobile-menu-overlay" onclick="toggleMenu()"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" onclick="toggleMenu()"><i class="fas fa-times"></i></button>
+        <ul class="nav-links">
+            <li><a href="about.html" onclick="toggleMenu()">About</a></li>
+            <li><a href="operations.html" onclick="toggleMenu()">Operations</a></li>
+            <li><a href="assets.html" onclick="toggleMenu()">Assets</a></li>
+            <li><a href="leadership.html" onclick="toggleMenu()">Leadership</a></li>
+            <li><a href="hse.html" onclick="toggleMenu()">HSE</a></li>
+            <li><a href="news.html" onclick="toggleMenu()">News</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div>
+            <span class="section-tag">Health, Safety & Environment</span>
+            <h1>HSE Excellence</h1>
+            <p>Safety is not just a priority — it is our foundation</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span style="color: var(--text-muted);">HSE</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Philosophy -->
+    <section>
+        <div class="two-col">
+            <div class="animate">
+                <span class="section-tag">Our Commitment</span>
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1.5rem;">Safety is Our Foundation</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    At Moni Pulo, we believe that all accidents are preventable. Our commitment to HSE excellence has earned us various milestones over the years, with our offshore and onshore facilities achieving over 5 million NLTI (No Lost Time Injury) hours.
+                </p>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    We operate in full compliance with the operational and fiscal requirements of the oil and gas sector, maintaining good standing with all industry stakeholders, regulators, and host communities.
+                </p>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    Our HSE management system is integrated into every aspect of our operations, from exploration and drilling to production and facilities maintenance. Every employee and contractor is empowered to stop work if they feel unsafe.
+                </p>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem;">
+                    <span style="background: rgba(245,158,11,0.1); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600;">5M+ NLTI Hours</span>
+                    <span style="background: rgba(245,158,11,0.1); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600;">Zero Tolerance</span>
+                    <span style="background: rgba(245,158,11,0.1); color: var(--accent); padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.85rem; font-weight: 600;">Continuous Improvement</span>
+                </div>
+            </div>
+            <div class="animate animate-delay-1">
+                <div style="background: var(--gradient-1); border-radius: 20px; padding: 4rem; text-align: center; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%); animation: rotate 20s linear infinite;"></div>
+                    <div style="font-size: 6rem; font-weight: 800; color: white; line-height: 1; position: relative;">5M+</div>
+                    <div style="color: rgba(255,255,255,0.9); font-size: 1.3rem; margin-top: 0.5rem; position: relative;">No Lost Time Injury</div>
+                    <div style="color: rgba(255,255,255,0.7); font-size: 1rem; margin-top: 0.25rem; position: relative;">Hours Achieved</div>
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.2); position: relative;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                            <div>
+                                <div style="font-size: 2rem; font-weight: 700; color: white;">100%</div>
+                                <div style="font-size: 0.85rem; color: rgba(255,255,255,0.8);">Regulatory Compliance</div>
+                            </div>
+                            <div>
+                                <div style="font-size: 2rem; font-weight: 700; color: white;">30+</div>
+                                <div style="font-size: 0.85rem; color: rgba(255,255,255,0.8);">Years Safe Operations</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HSE Pillars -->
+    <section style="background: var(--bg-light);">
+        <div class="section-header animate">
+            <span class="section-tag">Framework</span>
+            <h2 class="section-title">HSE Pillars</h2>
+            <p class="section-subtitle">The core principles that guide our safety culture</p>
+        </div>
+        <div class="card-grid">
+            <div class="card animate">
+                <div class="card-icon"><i class="fas fa-hard-hat"></i></div>
+                <h3>Workplace Safety</h3>
+                <p>Rigorous safety protocols for all offshore and onshore operations. Personal protective equipment, hazard identification, and risk assessment are mandatory for every task.</p>
+            </div>
+            <div class="card animate animate-delay-1">
+                <div class="card-icon"><i class="fas fa-heartbeat"></i></div>
+                <h3>Health Management</h3>
+                <p>Comprehensive health surveillance, medical fitness programs, and wellness initiatives to ensure the physical and mental wellbeing of all personnel.</p>
+            </div>
+            <div class="card animate animate-delay-2">
+                <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Environmental Protection</h3>
+                <p>Commitment to minimizing environmental impact through spill prevention, waste management, emissions control, and biodiversity protection in the Niger Delta.</p>
+            </div>
+            <div class="card animate">
+                <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Training & Competence</h3>
+                <p>Continuous HSE training for all employees and contractors. Regular drills, safety meetings, and competency assessments ensure everyone is prepared.</p>
+            </div>
+            <div class="card animate animate-delay-1">
+                <div class="card-icon"><i class="fas fa-clipboard-check"></i></div>
+                <h3>Incident Investigation</h3>
+                <p>Thorough investigation of all incidents and near-misses to identify root causes and implement corrective actions that prevent recurrence.</p>
+            </div>
+            <div class="card animate animate-delay-2">
+                <div class="card-icon"><i class="fas fa-comments"></i></div>
+                <h3>Stop Work Authority</h3>
+                <p>Every employee and contractor has the authority and obligation to stop any work they consider unsafe. No questions asked, no repercussions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Achievements -->
+    <section>
+        <div class="section-header animate">
+            <span class="section-tag">Milestones</span>
+            <h2 class="section-title">Safety Achievements</h2>
+            <p class="section-subtitle">Recognizing our commitment to incident-free operations</p>
+        </div>
+        <div style="max-width: 1000px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem;">
+                <div class="animate" style="background: var(--bg-light); border-radius: 20px; padding: 2.5rem; border: 1px solid var(--border); text-align: center;">
+                    <i class="fas fa-shield-alt" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--accent); line-height: 1;">5M+</div>
+                    <div style="color: var(--text-muted); margin-top: 0.5rem;">NLTI Hours</div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">Across all offshore and onshore facilities</p>
+                </div>
+                <div class="animate animate-delay-1" style="background: var(--bg-light); border-radius: 20px; padding: 2.5rem; border: 1px solid var(--border); text-align: center;">
+                    <i class="fas fa-certificate" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--accent); line-height: 1;">100%</div>
+                    <div style="color: var(--text-muted); margin-top: 0.5rem;">Regulatory Compliance</div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">Full compliance with DPR and industry standards</p>
+                </div>
+                <div class="animate animate-delay-2" style="background: var(--bg-light); border-radius: 20px; padding: 2.5rem; border: 1px solid var(--border); text-align: center;">
+                    <i class="fas fa-users" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--accent); line-height: 1;">100%</div>
+                    <div style="color: var(--text-muted); margin-top: 0.5rem;">Workforce Training</div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">All personnel complete mandatory HSE induction</p>
+                </div>
+                <div class="animate animate-delay-3" style="background: var(--bg-light); border-radius: 20px; padding: 2.5rem; border: 1px solid var(--border); text-align: center;">
+                    <i class="fas fa-award" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <div style="font-size: 3rem; font-weight: 800; color: var(--accent); line-height: 1;">30+</div>
+                    <div style="color: var(--text-muted); margin-top: 0.5rem;">Years Safe Operations</div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 1rem;">Consistent safety record since inception</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Environmental -->
+    <section style="background: var(--bg-light);">
+        <div class="two-col reverse">
+            <div class="animate">
+                <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&q=80" alt="Environmental protection">
+            </div>
+            <div class="animate animate-delay-1">
+                <span class="section-tag">Environment</span>
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1.5rem;">Environmental Stewardship</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    Operating in the sensitive Niger Delta ecosystem demands the highest level of environmental responsibility. Moni Pulo is committed to protecting the environment in which we operate through comprehensive environmental management practices.
+                </p>
+                <ul style="color: var(--text-muted); list-style: none; padding: 0;">
+                    <li style="margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--accent);"></i>
+                        Spill prevention and response readiness
+                    </li>
+                    <li style="margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--accent);"></i>
+                        Waste management and minimization
+                    </li>
+                    <li style="margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--accent);"></i>
+                        Emissions monitoring and reduction
+                    </li>
+                    <li style="margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--accent);"></i>
+                        Biodiversity protection programs
+                    </li>
+                    <li style="margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--accent);"></i>
+                        Community environmental education
+                    </li>
+                    <li style="margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.75rem;">
+                        <i class="fas fa-check-circle" style="color: var(--accent);"></i>
+                        Regular environmental audits
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community -->
+    <section>
+        <div class="section-header animate">
+            <span class="section-tag">Community</span>
+            <h2 class="section-title">Community Relations</h2>
+            <p class="section-subtitle">Creating shared value with our host communities</p>
+        </div>
+        <div class="two-col">
+            <div class="animate">
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    Moni Pulo maintains strong relationships with host communities across our operational areas. We believe that sustainable development requires active community participation and benefit-sharing.
+                </p>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    Our community development programs focus on education, healthcare, infrastructure, and economic empowerment for communities in the Niger Delta region where we operate.
+                </p>
+                <div class="feature-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-school"></i></div>
+                        <div>
+                            <h4>Education</h4>
+                            <p>Scholarships and school support</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-hospital"></i></div>
+                        <div>
+                            <h4>Healthcare</h4>
+                            <p>Medical outreach programs</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-road"></i></div>
+                        <div>
+                            <h4>Infrastructure</h4>
+                            <p>Roads and community projects</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-briefcase"></i></div>
+                        <div>
+                            <h4>Employment</h4>
+                            <p>Local content and job creation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="animate animate-delay-1">
+                <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=800&q=80" alt="Community engagement">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">MP</div>
+                    <div class="logo-text">Moni <span>Pulo</span></div>
+                </a>
+                <p>Indigenous oil and natural gas exploration and production company operating in the Niger Delta region of Nigeria since 1992.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="leadership.html">Leadership</a></li>
+                    <li><a href="about.html#founder">Our Founder</a></li>
+                    <li><a href="hse.html">HSE</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Operations</h4>
+                <ul>
+                    <li><a href="operations.html">Exploration</a></li>
+                    <li><a href="operations.html">Production</a></li>
+                    <li><a href="assets.html">Assets</a></li>
+                    <li><a href="operations.html">Facilities</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="news.html">News & Insights</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html">Careers</a></li>
+                    <li><a href="news.html">Media</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Moni Pulo (Petroleum Development) Ltd. All rights reserved. | RC 183333</p>
+        </div>
+    </footer>
+    <script>
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('active');
+            document.querySelector('.mobile-menu-overlay').classList.toggle('active');
+        }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.animate').forEach(el => observer.observe(el));
+        function animateCounter(el) {
+            const target = parseInt(el.getAttribute('data-count'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) { el.textContent = target.toLocaleString(); clearInterval(timer); }
+                else el.textContent = Math.floor(current).toLocaleString();
+            }, 16);
+        }
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+                    entry.target.classList.add('counted');
+                    animateCounter(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        document.querySelectorAll('.stat-number[data-count]').forEach(el => counterObserver.observe(el));
+    </script>
+</body>
+</html>

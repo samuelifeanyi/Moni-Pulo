@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Moni Pulo (Petroleum Development) Ltd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">MP</div>
+            <div class="logo-text">Moni <span>Pulo</span></div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="about.html" class="">About</a></li>
+            <li><a href="operations.html" class="">Operations</a></li>
+            <li><a href="assets.html" class="">Assets</a></li>
+            <li><a href="leadership.html" class="">Leadership</a></li>
+            <li><a href="hse.html" class="">HSE</a></li>
+            <li><a href="news.html" class="">News</a></li>
+            <li><a href="contact.html" class="">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+    <div class="mobile-menu-overlay" onclick="toggleMenu()"></div>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" onclick="toggleMenu()"><i class="fas fa-times"></i></button>
+        <ul class="nav-links">
+            <li><a href="about.html" onclick="toggleMenu()">About</a></li>
+            <li><a href="operations.html" onclick="toggleMenu()">Operations</a></li>
+            <li><a href="assets.html" onclick="toggleMenu()">Assets</a></li>
+            <li><a href="leadership.html" onclick="toggleMenu()">Leadership</a></li>
+            <li><a href="hse.html" onclick="toggleMenu()">HSE</a></li>
+            <li><a href="news.html" onclick="toggleMenu()">News</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; padding-top: 80px;">
+        <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(2,6,23,0.92) 0%, rgba(15,23,42,0.85) 50%, rgba(2,6,23,0.95) 100%), url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1920&q=80') center/cover;"></div>
+        <div style="position: absolute; inset: 0; overflow: hidden;" id="particles"></div>
+        <div style="position: relative; z-index: 2; text-align: center; max-width: 900px; padding: 0 2rem;">
+            <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.3); padding: 0.5rem 1.2rem; border-radius: 50px; font-size: 0.85rem; color: var(--accent); margin-bottom: 2rem; animation: fadeInUp 1s ease;">
+                <i class="fas fa-circle" style="font-size: 8px; animation: pulse 2s infinite;"></i>
+                Indigenous Oil & Gas Producer Since 1992
+            </div>
+            <h1 style="font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 6vw, 5rem); font-weight: 700; line-height: 1.1; margin-bottom: 1.5rem; animation: fadeInUp 1s ease 0.2s both;">
+                With Robust E&P Technology<br>
+                <span style="background: var(--gradient-1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Maximizing Hydrocarbon Production</span>
+            </h1>
+            <p style="font-size: 1.2rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 2.5rem; animation: fadeInUp 1s ease 0.4s both;">
+                One of Nigeria's finest indigenous oil and natural gas producers, strategically positioned in the Niger Delta to maximize production and recovery from existing assets.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; animation: fadeInUp 1s ease 0.6s both;">
+                <a href="operations.html" class="btn-primary">Explore Our Operations <i class="fas fa-arrow-right"></i></a>
+                <a href="about.html" class="btn-secondary">Learn More <i class="fas fa-play-circle"></i></a>
+            </div>
+        </div>
+        <div style="position: absolute; bottom: 3rem; left: 0; right: 0; display: flex; justify-content: center; gap: 4rem; padding: 0 2rem; z-index: 2; animation: fadeInUp 1s ease 0.8s both;">
+            <div style="text-align: center;">
+                <span style="font-size: 2.5rem; font-weight: 800; color: var(--accent); display: block;">30+</span>
+                <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">Years of Operations</span>
+            </div>
+            <div style="text-align: center;">
+                <span style="font-size: 2.5rem; font-weight: 800; color: var(--accent); display: block;">5M+</span>
+                <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">NLTI Achieved</span>
+            </div>
+            <div style="text-align: center;">
+                <span style="font-size: 2.5rem; font-weight: 800; color: var(--accent); display: block;">4</span>
+                <span style="font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px;">Concessions</span>
+            </div>
+        </div>
+        <div style="position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); z-index: 2; animation: bounce 2s infinite;">
+            <i class="fas fa-chevron-down" style="color: var(--accent); font-size: 1.5rem;"></i>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section style="background: var(--bg-light);">
+        <div class="two-col">
+            <div class="animate">
+                <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=800&q=80" alt="Oil rig operations" style="border-radius: 20px; box-shadow: 0 30px 60px rgba(0,0,0,0.4); width: 100%;">
+            </div>
+            <div class="animate animate-delay-1">
+                <span class="section-tag">About Us</span>
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1.5rem;">Transforming Nigeria's Energy Landscape With Innovation</h3>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    Moni Pulo Limited (MPL) is a private indigenous oil and gas exploration and production company founded in 1992 by High Chief (Dr.) O.B. Lulu-Briggs. We operate according to the highest global standards, benchmarking our operations with multinational oil exploration companies.
+                </p>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 1.05rem;">
+                    As the sole operator of OML 114 in the eastern lobe of the tertiary Niger-Delta play, we have consistently demonstrated our commitment to excellence, safety, and sustainable development.
+                </p>
+                <a href="about.html" class="btn-outline">Read Our Story <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar">
+        <div class="stats-grid">
+            <div class="animate">
+                <div class="stat-number" data-count="1992">0</div>
+                <div class="stat-label">Year Founded</div>
+            </div>
+            <div class="animate animate-delay-1">
+                <div class="stat-number" data-count="30">0</div>
+                <div class="stat-label">Years of Operations</div>
+            </div>
+            <div class="animate animate-delay-2">
+                <div class="stat-number" data-count="5000000">0</div>
+                <div class="stat-label">NLTI Hours Achieved</div>
+            </div>
+            <div class="animate animate-delay-3">
+                <div class="stat-number" data-count="4">0</div>
+                <div class="stat-label">Active Concessions</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Operations Preview -->
+    <section>
+        <div class="section-header animate">
+            <span class="section-tag">What We Do</span>
+            <h2 class="section-title">Our Core Operations</h2>
+            <p class="section-subtitle">Comprehensive oil and gas exploration and production services across Nigeria's Niger Delta region</p>
+        </div>
+        <div class="card-grid">
+            <div class="card animate">
+                <div class="card-icon"><i class="fas fa-oil-well"></i></div>
+                <h3>Production Operations</h3>
+                <p>Operating the Abana Field with a floating production facility (AGBANI FPF) and two fixed wellhead platforms, delivering stabilized crude oil for export via sub-sea pipeline.</p>
+                <a href="operations.html" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="card animate animate-delay-1">
+                <div class="card-icon"><i class="fas fa-search-location"></i></div>
+                <h3>Exploration</h3>
+                <p>Acquisition and processing of 3D seismic data across OML 114 and OPL 231. Active appraisal of viable fields for hydrocarbon exploration.</p>
+                <a href="operations.html" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="card animate animate-delay-2">
+                <div class="card-icon"><i class="fas fa-tools"></i></div>
+                <h3>Well Intervention</h3>
+                <p>Comprehensive well optimization and intervention programs to maximize hydrocarbon recovery from existing wells.</p>
+                <a href="operations.html" class="card-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="operations.html" class="btn-outline">View All Operations <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Assets Preview -->
+    <section style="background: var(--bg-light);">
+        <div class="section-header animate">
+            <span class="section-tag">Our Assets</span>
+            <h2 class="section-title">Concessions & Fields</h2>
+            <p class="section-subtitle">Strategically positioned assets across Nigeria's prolific Niger Delta basin</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; max-width: 1200px; margin: 0 auto;">
+            <div class="img-card animate" style="background-image: linear-gradient(to top, rgba(2,6,23,0.95) 0%, rgba(2,6,23,0.4) 60%, transparent 100%), url('https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=800&q=80');">
+                <div class="overlay"></div>
+                <div class="content">
+                    <span class="tag">Producing Asset</span>
+                    <h3>OML 114 - Abana Field</h3>
+                    <p>Our flagship producing asset located in the Cross River estuary, 30km south of Calabar.</p>
+                </div>
+            </div>
+            <div class="img-card animate animate-delay-1" style="background-image: linear-gradient(to top, rgba(2,6,23,0.95) 0%, rgba(2,6,23,0.4) 60%, transparent 100%), url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&q=80');">
+                <div class="overlay"></div>
+                <div class="content">
+                    <span class="tag">Exploration</span>
+                    <h3>OPL 231 - Ituk Field</h3>
+                    <p>3D seismic data acquired with exploration and appraisal wells drilled.</p>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="assets.html" class="btn-outline">View All Assets <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Founder Quote -->
+    <section>
+        <div class="two-col">
+            <div class="animate">
+                <span style="font-family: 'Playfair Display', serif; font-size: 8rem; color: var(--accent); opacity: 0.2; line-height: 1; display: block; margin-bottom: -2rem;">"</span>
+                <blockquote style="font-family: 'Playfair Display', serif; font-size: 1.5rem; font-style: italic; line-height: 1.6; margin-bottom: 2rem;">
+                    "The journey of a thousand miles starts with a single step... and it was with a single and simple step and single minded focus that the journey of Moni Pulo Limited began in 1992."
+                </blockquote>
+                <div style="font-family: 'Inter', sans-serif; font-style: normal;">
+                    <span style="font-size: 1.2rem; font-weight: 700; color: var(--accent); display: block; margin-bottom: 0.3rem;">High Chief (Dr.) O.B. Lulu-Briggs</span>
+                    <span style="font-size: 0.9rem; color: var(--text-muted);">OON, DCF, Inikeiroari V Of Kalabari Kingdom<br>Founder & Chairman</span>
+                </div>
+                <a href="about.html#founder" class="btn-outline" style="margin-top: 2rem;">Read Full Story <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="animate animate-delay-1">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80" alt="Founder" style="border-radius: 20px; box-shadow: 0 30px 60px rgba(0,0,0,0.4); width: 100%; max-width: 450px; margin: 0 auto; display: block;">
+            </div>
+        </div>
+    </section>
+
+    <!-- News Preview -->
+    <section style="background: var(--bg-light);">
+        <div class="section-header animate">
+            <span class="section-tag">News & Insights</span>
+            <h2 class="section-title">Latest Updates</h2>
+            <p class="section-subtitle">Stay informed about our operations and industry developments</p>
+        </div>
+        <div class="card-grid">
+            <div class="news-card animate">
+                <div class="news-image"><i class="fas fa-newspaper"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Operations Update</div>
+                    <h3>Well Optimization Program in Abana Field</h3>
+                    <p>Moni Pulo has commenced plans to carry out well optimization in its Abana field, continuing our drive to maximize hydrocarbon production.</p>
+                    <a href="news.html" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-card animate animate-delay-1">
+                <div class="news-image"><i class="fas fa-globe"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Industry Insight</div>
+                    <h3>Patriotism Drives Nigeria's Indigenous E&P</h3>
+                    <p>Dr. Seinye O.B. Lulu-Briggs discusses how patriotism drives investment in the emerging gas-to-power sector.</p>
+                    <a href="news.html" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="news-card animate animate-delay-2">
+                <div class="news-image"><i class="fas fa-award"></i></div>
+                <div class="news-content">
+                    <div class="news-date">Milestone</div>
+                    <h3>HSE Excellence Recognition</h3>
+                    <p>Our commitment to safety continues to earn industry recognition with consistent NLTI milestones across all facilities.</p>
+                    <a href="news.html" class="news-link">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="news.html" class="btn-outline">View All News <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section>
+        <div style="max-width: 800px; margin: 0 auto; background: var(--bg-light); border-radius: 24px; padding: 3rem; text-align: center; border: 1px solid var(--border); position: relative; overflow: hidden;">
+            <div style="position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--gradient-1);"></div>
+            <h3 style="font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 1rem;">Stay Updated With Our Newsletter</h3>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Subscribe to receive the latest news, operational updates, and insights from Moni Pulo Limited.</p>
+            <form style="display: flex; gap: 1rem; max-width: 500px; margin: 0 auto;" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                <input type="email" placeholder="Enter your email address" required style="flex: 1; padding: 1rem 1.5rem; border-radius: 50px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-size: 1rem; outline: none;">
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <style>
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+        .particle {
+            position: absolute;
+            width: 4px; height: 4px;
+            background: var(--accent);
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+    <script>
+        (function() {
+            const container = document.getElementById('particles');
+            for (let i = 0; i < 30; i++) {
+                const p = document.createElement('div');
+                p.className = 'particle';
+                p.style.left = Math.random() * 100 + '%';
+                p.style.top = Math.random() * 100 + '%';
+                p.style.animationDelay = Math.random() * 6 + 's';
+                p.style.animationDuration = (4 + Math.random() * 4) + 's';
+                container.appendChild(p);
+            }
+        })();
+    </script>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">MP</div>
+                    <div class="logo-text">Moni <span>Pulo</span></div>
+                </a>
+                <p>Indigenous oil and natural gas exploration and production company operating in the Niger Delta region of Nigeria since 1992.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="leadership.html">Leadership</a></li>
+                    <li><a href="about.html#founder">Our Founder</a></li>
+                    <li><a href="hse.html">HSE</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Operations</h4>
+                <ul>
+                    <li><a href="operations.html">Exploration</a></li>
+                    <li><a href="operations.html">Production</a></li>
+                    <li><a href="assets.html">Assets</a></li>
+                    <li><a href="operations.html">Facilities</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="news.html">News & Insights</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html">Careers</a></li>
+                    <li><a href="news.html">Media</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Moni Pulo (Petroleum Development) Ltd. All rights reserved. | RC 183333</p>
+        </div>
+    </footer>
+    <script>
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) navbar.classList.add('scrolled');
+            else navbar.classList.remove('scrolled');
+        });
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('active');
+            document.querySelector('.mobile-menu-overlay').classList.toggle('active');
+        }
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        document.querySelectorAll('.animate').forEach(el => observer.observe(el));
+        function animateCounter(el) {
+            const target = parseInt(el.getAttribute('data-count'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) { el.textContent = target.toLocaleString(); clearInterval(timer); }
+                else el.textContent = Math.floor(current).toLocaleString();
+            }, 16);
+        }
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+                    entry.target.classList.add('counted');
+                    animateCounter(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        document.querySelectorAll('.stat-number[data-count]').forEach(el => counterObserver.observe(el));
+    </script>
+</body>
+</html>
